@@ -1,0 +1,5 @@
+{
+  "ignoreSpaces": ["spaces/AAAAexample1", "AAAAexample2"],
+  "ignoreNames": ["weekly standup", "random"],
+  "ignoreTypes": []
+}
